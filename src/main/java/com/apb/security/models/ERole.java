@@ -1,0 +1,16 @@
+package com.apb.security.models;
+
+public enum ERole {
+  ROLE_USER,
+  ROLE_MODERATOR,
+  ROLE_ADMIN,
+  ROLE_GUEST,
+  ROLE_OPERATOR,
+  ROLE_EDITOR,
+  ROLE_STAFF,
+  ROLE_SUPERVISOR,
+  ROLE_PARTNER,
+  ROLE_DEVELOPER,
+  ROLE_MEMBERS,
+  ROLE_VENDORS,
+}

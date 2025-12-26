@@ -1,0 +1,69 @@
+spring:
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 2MB
+  devtools:
+    livereload:
+      enabled: true
+      port: 35729
+    add-properties: true
+
+  datasource:
+    url: jdbc:mariadb://10.1.11.179:3306/shoppy_db
+    username: admin
+    password: cbs@2025
+    driver-class-name: org.mariadb.jdbc.Driver
+    hikari:
+      max-lifetime: 1800000
+      idle-timeout: 600000
+      connection-timeout: 30000
+      maximum-pool-size: 10
+      minimum-idle: 5
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+#    properties:
+#      hibernate:
+
+
+  #        dialect: org.hibernate.dialect.MariaDBDialect
+  rabbitmq:
+    host: 10.1.11.179
+    port: 5672
+    username: cbsadmin
+    password: cbs@2025
+
+    queue:
+
+
+    routingKey:
+
+
+
+server:
+  address: 0.0.0.0
+  port: 5060
+
+app:
+  jwtSecret: 5367566B59703373367639792F423F4528482B4D6251655468576D5A71347437
+  jwtExpirationMs: 86400000
+  #  jwtExpirationMs: 3000
+  jwtCookie: AccessToken
+
+logging:
+  level:
+    sql: error
+    web: off
+    root: info
+    org:
+      hibernate:
+
+      springframework:
+        web: off
+#
+file:
+  upload:
+    path: D:\UPLOADS\images
